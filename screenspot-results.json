@@ -1,0 +1,122 @@
+{
+  "overall": {
+    "samples": 1272,
+    "before_correct": 850,
+    "after_correct": 985,
+    "before_accuracy": 0.6682389937106918,
+    "after_accuracy": 0.77437106918239,
+    "delta_percentage_points": 10.61320754716981,
+    "improved": 178,
+    "regressed": 43
+  },
+  "mobile": {
+    "samples": 502,
+    "before_correct": 364,
+    "after_correct": 412,
+    "before_accuracy": 0.7250996015936255,
+    "after_accuracy": 0.8207171314741036,
+    "delta_percentage_points": 9.56175298804781,
+    "improved": 64,
+    "regressed": 16
+  },
+  "desktop": {
+    "samples": 334,
+    "before_correct": 204,
+    "after_correct": 250,
+    "before_accuracy": 0.6107784431137725,
+    "after_accuracy": 0.7485029940119761,
+    "delta_percentage_points": 13.77245508982036,
+    "improved": 56,
+    "regressed": 10
+  },
+  "web": {
+    "samples": 436,
+    "before_correct": 282,
+    "after_correct": 323,
+    "before_accuracy": 0.6467889908256881,
+    "after_accuracy": 0.7408256880733946,
+    "delta_percentage_points": 9.403669724770642,
+    "improved": 58,
+    "regressed": 17
+  },
+  "text": {
+    "samples": 697,
+    "before_correct": 534,
+    "after_correct": 609,
+    "before_accuracy": 0.7661406025824964,
+    "after_accuracy": 0.8737446197991392,
+    "delta_percentage_points": 10.760401721664275,
+    "improved": 94,
+    "regressed": 19
+  },
+  "mobile/text": {
+    "samples": 273,
+    "before_correct": 222,
+    "after_correct": 252,
+    "before_accuracy": 0.8131868131868132,
+    "after_accuracy": 0.9230769230769231,
+    "delta_percentage_points": 10.989010989010989,
+    "improved": 34,
+    "regressed": 4
+  },
+  "desktop/text": {
+    "samples": 194,
+    "before_correct": 140,
+    "after_correct": 168,
+    "before_accuracy": 0.7216494845360825,
+    "after_accuracy": 0.865979381443299,
+    "delta_percentage_points": 14.43298969072165,
+    "improved": 35,
+    "regressed": 7
+  },
+  "web/text": {
+    "samples": 230,
+    "before_correct": 172,
+    "after_correct": 189,
+    "before_accuracy": 0.7478260869565218,
+    "after_accuracy": 0.8217391304347826,
+    "delta_percentage_points": 7.391304347826087,
+    "improved": 25,
+    "regressed": 8
+  },
+  "icon": {
+    "samples": 575,
+    "before_correct": 316,
+    "after_correct": 376,
+    "before_accuracy": 0.5495652173913044,
+    "after_accuracy": 0.6539130434782608,
+    "delta_percentage_points": 10.434782608695652,
+    "improved": 84,
+    "regressed": 24
+  },
+  "mobile/icon": {
+    "samples": 229,
+    "before_correct": 142,
+    "after_correct": 160,
+    "before_accuracy": 0.6200873362445415,
+    "after_accuracy": 0.6986899563318777,
+    "delta_percentage_points": 7.860262008733624,
+    "improved": 30,
+    "regressed": 12
+  },
+  "desktop/icon": {
+    "samples": 140,
+    "before_correct": 64,
+    "after_correct": 82,
+    "before_accuracy": 0.45714285714285713,
+    "after_accuracy": 0.5857142857142857,
+    "delta_percentage_points": 12.857142857142858,
+    "improved": 21,
+    "regressed": 3
+  },
+  "web/icon": {
+    "samples": 206,
+    "before_correct": 110,
+    "after_correct": 134,
+    "before_accuracy": 0.5339805825242718,
+    "after_accuracy": 0.6504854368932039,
+    "delta_percentage_points": 11.650485436893204,
+    "improved": 33,
+    "regressed": 9
+  }
+}
